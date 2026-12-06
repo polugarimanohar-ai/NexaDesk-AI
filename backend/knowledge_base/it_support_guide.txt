@@ -1,0 +1,42 @@
+NexaDesk IT Support Knowledge Base
+
+WIFI AND NETWORK
+1. Confirm Wi-Fi is enabled and airplane mode is disabled.
+2. Check whether other devices can connect to the same network.
+3. Restart the device and reconnect to the approved network.
+4. If multiple employees are affected, report a possible network outage to IT.
+5. Do not share corporate Wi-Fi passwords in public channels.
+
+SLOW COMPUTER
+1. Save work and close unused applications.
+2. Restart the computer if practical.
+3. Check available disk space using approved operating-system settings.
+4. Install updates only through the organization's approved update process.
+5. If overheating, unusual noises, repeated crashes or data loss occur, contact IT.
+
+EMAIL ACCESS
+1. Check network connectivity and the organization's service-status page.
+2. Confirm the username is correct.
+3. Use the organization's official password-reset process if access is denied.
+4. Never share passwords or multi-factor authentication codes with support staff.
+5. Report unexpected MFA prompts immediately.
+
+PYTHON INSTALLATION
+1. Use the official Python distribution or the organization's approved software portal.
+2. Confirm Python is available with python --version in a terminal.
+3. On Windows, try py --version if the python command is not found.
+4. Use a virtual environment for project dependencies.
+5. Ask IT for help if installation requires administrator privileges.
+
+SERVER OR APPLICATION ERROR
+1. Record the exact error message, application name and approximate time.
+2. Check whether colleagues are experiencing the same problem.
+3. Retry once after confirming connectivity.
+4. Do not repeatedly restart production services or change server configuration.
+5. Escalate service outages and suspected security incidents to the on-call IT team.
+
+SECURITY
+Never request or disclose passwords, OTPs, API keys, recovery codes or private credentials.
+If phishing, malware, ransomware or suspected data exposure is reported, stop interacting
+with the suspicious content and contact the organization's security/IT response team
+through its approved incident-reporting channel.
