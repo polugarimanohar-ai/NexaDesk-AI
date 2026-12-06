@@ -117,13 +117,15 @@ High-priority and potentially security-related issues are flagged for human revi
 
 The chatbot accepts IT-related questions and generates troubleshooting guidance.
 
-![NexaDesk AI Support Assistant](screenshots/support-assistant.png)
+![NexaDesk AI Support Assistant]<img width="1917" height="910" alt="Screenshot 2026-12-06 165027" src="https://github.com/user-attachments/assets/c060f130-bb08-4e6b-944a-67e1a4995149" />
+
 
 ### 🎫 Ticket Management Dashboard
 
 The dashboard displays support tickets, issue categories, priorities and ticket statuses.
 
-![NexaDesk AI Ticket Dashboard](screenshots/ticket-dashboard.png)
+![NexaDesk AI Ticket Dashboard]<img width="1573" height="910" alt="Screenshot 2026-12-06 165043" src="https://github.com/user-attachments/assets/fd492065-9948-4462-b491-0e80c746df67" />
+
 
 > Replace the two screenshot paths above with your actual screenshot paths in the repository. For example, you can create a `screenshots` folder and upload your application screenshots there.
 
